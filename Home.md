@@ -1,1 +1,1 @@
-Welcome to the birdinforest.github.io wiki!
+[OpenGL](https://github.com/birdinforest/birdinforest.github.io/wiki/OpenGL)
